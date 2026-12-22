@@ -1,4 +1,4 @@
-from data.src.validator import validate_records
+from src.validator import validate_records
 
 VALID_RECORD = {
     "run_id": "RUN-TEST-001",
